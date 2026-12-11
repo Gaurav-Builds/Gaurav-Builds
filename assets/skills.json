@@ -1,0 +1,13 @@
+{
+  "title": "Skill Radar",
+  "_comment": "Values are 0-100 and self-rated. Edit any label or score and re-run scripts/radar.py (or push to trigger the workflow); 5-8 axes reads best.",
+  "axes": [
+    { "label": "Python",       "value": 88 },
+    { "label": "Data Science", "value": 84 },
+    { "label": "AI & Prompts", "value": 85 },
+    { "label": "DevOps / CI",  "value": 82 },
+    { "label": "Cloud / AWS",  "value": 76 },
+    { "label": "MERN / Web",   "value": 80 },
+    { "label": "C++ / DSA",    "value": 78 }
+  ]
+}

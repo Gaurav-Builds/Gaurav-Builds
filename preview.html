@@ -1,0 +1,86 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Gaurav-Builds — profile assets preview</title>
+<style>
+  :root { color-scheme: dark }
+  body { background:#0d1117; color:#c9d1d9; font:15px/1.5 ui-sans-serif,Segoe UI,system-ui,sans-serif;
+         margin:0; padding:40px; }
+  h1 { font-size:20px; color:#39d353; letter-spacing:.02em }
+  h2 { font-size:13px; text-transform:uppercase; letter-spacing:.12em; color:#8b949e;
+       border-bottom:1px solid #21262d; padding-bottom:8px; margin:44px 0 18px }
+  .row { display:flex; gap:24px; flex-wrap:wrap; align-items:flex-start }
+  .grid { display:grid; grid-template-columns:repeat(2, minmax(0, 420px)); gap:16px }
+  .card { background:#0d1117; border:1px solid #21262d; border-radius:10px; padding:18px }
+  .card.light { background:#fff; border-color:#d0d7de }
+  .tag { font:11px ui-monospace,Consolas,monospace; color:#8b949e; display:block; margin-bottom:10px }
+  img { display:block; max-width:100% }
+  button { background:#21262d; color:#c9d1d9; border:1px solid #30363d; border-radius:6px;
+           padding:5px 12px; font:inherit; font-size:12px; cursor:pointer; margin-left:14px;
+           vertical-align:middle; text-transform:none; letter-spacing:0 }
+  button:hover { background:#30363d; border-color:#39d353; color:#39d353 }
+  .missing { color:#8b949e; font-style:italic; font-size:13px }
+</style>
+
+<h1>Gaurav-Builds — local profile assets preview</h1>
+<p class="missing">Every generated SVG is shown against both dark and light GitHub themes.</p>
+
+<h2>portrait <button id="replay">replay the load-in</button></h2>
+<div class="row">
+  <div class="card"><span class="tag">portrait.svg (on dark)</span>
+    <img class="portrait" src="assets/portrait.svg" width="300"></div>
+  <div class="card light"><span class="tag" style="color:#57606a">portrait.svg (on light)</span>
+    <img class="portrait" src="assets/portrait.svg" width="300"></div>
+</div>
+<script>
+  document.getElementById('replay').onclick = () => {
+    document.querySelectorAll('img.portrait').forEach(img => {
+      img.src = 'assets/portrait.svg?' + Date.now();
+    });
+  };
+</script>
+
+<h2>skill radar</h2>
+<div class="row">
+  <div class="card"><span class="tag">radar-dark.svg</span><img src="assets/radar-dark.svg" width="420"></div>
+  <div class="card light"><span class="tag" style="color:#57606a">radar-light.svg</span><img src="assets/radar-light.svg" width="420"></div>
+</div>
+
+<h2>language radar (live from github api)</h2>
+<div class="row">
+  <div class="card"><span class="tag">radar-langs-dark.svg</span><img src="assets/radar-langs-dark.svg" width="420"></div>
+  <div class="card light"><span class="tag" style="color:#57606a">radar-langs-light.svg</span><img src="assets/radar-langs-light.svg" width="420"></div>
+</div>
+
+<h2>stats card</h2>
+<div class="row">
+  <div class="card"><span class="tag">card-stats-dark.svg</span><img src="assets/card-stats-dark.svg" width="480"></div>
+  <div class="card light"><span class="tag" style="color:#57606a">card-stats-light.svg</span><img src="assets/card-stats-light.svg" width="480"></div>
+</div>
+
+<h2>selected work — dark &amp; light bento cards</h2>
+<div class="row">
+  <div class="card">
+    <span class="tag">dark theme</span>
+    <div class="grid">
+      <img src="assets/card-My_Portfolio-dark.svg" width="420">
+      <img src="assets/card-J.A.R.V.I.S-AI-dark.svg" width="420">
+      <img src="assets/card-MERN-code-compiler-project--dark.svg" width="420">
+      <img src="assets/card-devops-app-dark.svg" width="420">
+    </div>
+  </div>
+  <div class="card light">
+    <span class="tag" style="color:#57606a">light theme</span>
+    <div class="grid">
+      <img src="assets/card-My_Portfolio-light.svg" width="420">
+      <img src="assets/card-J.A.R.V.I.S-AI-light.svg" width="420">
+      <img src="assets/card-MERN-code-compiler-project--light.svg" width="420">
+      <img src="assets/card-devops-app-light.svg" width="420">
+    </div>
+  </div>
+</div>
+
+<h2>metrics (generated on github actions after push)</h2>
+<div class="row">
+  <div class="card"><span class="tag">metrics.isocalendar.svg</span>
+    <img src="assets/metrics.isocalendar.svg" width="620" onerror="this.replaceWith(Object.assign(document.createElement('p'),{className:'missing',textContent:'produced by the Metrics workflow once pushed and run on GitHub'}))"></div>
+</div>

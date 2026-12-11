@@ -1,0 +1,21 @@
+{
+  "_comment": "Featured repos, in README order. Star/fork/language come live from the API on every run; description here overrides the repo's GitHub description when set.",
+  "projects": [
+    {
+      "repo": "My_Portfolio",
+      "description": "Personal developer portfolio showcasing work across data science, cloud infrastructure, DevOps automation, and full-stack engineering."
+    },
+    {
+      "repo": "J.A.R.V.I.S-AI",
+      "description": "Python-based intelligent voice assistant performing real-time desktop automation, web search, and system control via speech recognition and NLP."
+    },
+    {
+      "repo": "MERN-code-compiler-project-",
+      "description": "Online multi-language code compiler and problem-solving platform built with the MERN stack, supporting code execution and result evaluation."
+    },
+    {
+      "repo": "devops-app",
+      "description": "Cloud-deployed web application hosted on AWS EC2 with Apache/Nginx server configuration and an automated Git deployment workflow."
+    }
+  ]
+}
